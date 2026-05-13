@@ -55,6 +55,12 @@ export default defineConfig({
         ]
       },
       {
+        text: 'Kiểm thử',
+        items: [
+          { text: 'Test Plan', link: '/testing/test-plan' }
+        ]
+      },
+      {
         text: 'Quản lý dự án',
         items: [
           { text: 'Biên bản họp', link: '/meeting-notes/' },

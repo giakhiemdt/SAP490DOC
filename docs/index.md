@@ -11,6 +11,7 @@
 - [Query Editor](./ui/query-editor)
 - [Saved Queries](./ui/saved-queries)
 - [Query Logs](./ui/query-logs)
+- [Test Plan](./testing/test-plan)
 - [Yêu cầu hệ thống](./requirements/)
 - [Kiến trúc hệ thống](./architecture/)
 - [Database](./database)
@@ -25,4 +26,5 @@
 | Kỹ thuật | RAP/OData, ABAP object, security, transport, testing, timeline |
 | Thiết kế | Kiến trúc, database, API, UI/UX |
 | Giao diện | Query Editor, Saved Queries, Query Logs |
+| Kiểm thử | Test plan, test case, exit criteria, demo test script |
 | Quản lý | Thành viên, kế hoạch, biên bản họp, tài liệu đính kèm |

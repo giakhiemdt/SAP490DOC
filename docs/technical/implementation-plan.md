@@ -585,6 +585,8 @@ sequenceDiagram
 
 ABAP Unit is the baseline unit-testing framework, ATC is the baseline static quality gate, and RAP service bindings support dedicated OData integration tests. For performance and troubleshooting, use SQL Trace/ST05, SAT runtime analysis, and SQL Monitor for longer-run evidence. That combination is strong enough for a student project and aligned with standard ABAP quality practice. 
 
+Kế hoạch kiểm thử chi tiết nằm tại [Test Plan](../testing/test-plan).
+
 ### Testing strategy
 
 | Test layer | Scope | Tooling | Exit criterion |

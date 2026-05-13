@@ -20,10 +20,11 @@
 | Hoàn thiện tài liệu nghiệp vụ | Team | Done | Đã có trang nghiệp vụ chi tiết. |
 | Chuẩn hóa thiết kế kỹ thuật | Team | In progress | Đã có implementation plan, cần bổ sung diagram và quyết định thực tế của nhóm. |
 | Bổ sung UI wireframe | Frontend | Todo | Cần ảnh/mockup cho Query Editor, Saved Queries, Query Logs. |
-| Bổ sung test plan | QA/Backend | Todo | Cần test case validation, authorization, log, masking. |
+| Bổ sung test plan | QA/Backend | Done | Đã có [Test Plan](./testing/test-plan). |
 
 ## Tài liệu liên quan
 
 - [Giới thiệu dự án](./project/overview)
 - [Nghiệp vụ dự án](./business/)
 - [Kế hoạch triển khai kỹ thuật](./technical/implementation-plan)
+- [Test Plan](./testing/test-plan)
