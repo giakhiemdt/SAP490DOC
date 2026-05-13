@@ -7,6 +7,10 @@
 - [Giới thiệu dự án](./project/overview)
 - [Nghiệp vụ dự án](./business/)
 - [Kế hoạch triển khai kỹ thuật](./technical/implementation-plan)
+- [SQL validation rules](./security/sql-validation-rules)
+- [Query Editor](./ui/query-editor)
+- [Saved Queries](./ui/saved-queries)
+- [Query Logs](./ui/query-logs)
 - [Yêu cầu hệ thống](./requirements/)
 - [Kiến trúc hệ thống](./architecture/)
 - [Database](./database)
@@ -20,4 +24,5 @@
 | Nghiệp vụ | Chức năng chính, role, luồng xử lý, quy tắc kiểm soát |
 | Kỹ thuật | RAP/OData, ABAP object, security, transport, testing, timeline |
 | Thiết kế | Kiến trúc, database, API, UI/UX |
+| Giao diện | Query Editor, Saved Queries, Query Logs |
 | Quản lý | Thành viên, kế hoạch, biên bản họp, tài liệu đính kèm |

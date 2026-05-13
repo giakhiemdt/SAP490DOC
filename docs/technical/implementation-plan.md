@@ -424,6 +424,12 @@ SLG1 should be used for operational diagnostics, while `ZSQLWB_LOG` should be us
 
 For an external UI, bind the service as an OData Web API rather than an OData UI service. SAP’s CDS service-binding documentation explicitly distinguishes Web APIs as data-only content without UI control metadata, which is exactly what an external SQL workbench client needs. RAP services are published through service bindings, and the published endpoint and metadata can be verified in the service-binding editor. 
 
+Tài liệu UI chi tiết:
+
+- [Query Editor](../ui/query-editor)
+- [Saved Queries](../ui/saved-queries)
+- [Query Logs](../ui/query-logs)
+
 ### Recommended OData contract
 
 | Artifact | Name | Kind | Purpose |

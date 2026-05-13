@@ -13,6 +13,7 @@ export default defineConfig({
       { text: 'Tổng quan', link: '/project/overview' },
       { text: 'Nghiệp vụ', link: '/business/' },
       { text: 'Kỹ thuật', link: '/technical/implementation-plan' },
+      { text: 'UI', link: '/ui/query-editor' },
       { text: 'Tài liệu', link: '/documents/' }
     ],
     sidebar: [
@@ -38,10 +39,19 @@ export default defineConfig({
         text: 'Thiết kế hệ thống',
         items: [
           { text: 'Kế hoạch triển khai', link: '/technical/implementation-plan' },
+          { text: 'SQL validation rules', link: '/security/sql-validation-rules' },
           { text: 'Kiến trúc', link: '/architecture/' },
           { text: 'Database', link: '/database/' },
           { text: 'API', link: '/api/' },
           { text: 'UI/UX', link: '/ui-ux/' }
+        ]
+      },
+      {
+        text: 'Giao diện',
+        items: [
+          { text: 'Query Editor', link: '/ui/query-editor' },
+          { text: 'Saved Queries', link: '/ui/saved-queries' },
+          { text: 'Query Logs', link: '/ui/query-logs' }
         ]
       },
       {
