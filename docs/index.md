@@ -1,19 +1,23 @@
-# Tài liệu đồ án SAP490
+# SAP490DOC
 
-Đây là cổng tài liệu nội bộ của nhóm. Mỗi mục trong menu là một trang riêng, có thể mở như một website bình thường.
+Đây là cổng tài liệu của đồ án **Interactive ABAP SQL Workbench Tool**. Nội dung chính đã được tổ chức lại thành các trang riêng để nhóm có thể đọc theo luồng: tổng quan, nghiệp vụ, thiết kế kỹ thuật, API, database và tài liệu đính kèm.
 
 ## Truy cập nhanh
 
+- [Giới thiệu dự án](./project/overview)
+- [Nghiệp vụ dự án](./business/)
+- [Kế hoạch triển khai kỹ thuật](./technical/implementation-plan)
 - [Yêu cầu hệ thống](./requirements/)
-- [Use Case](./use-cases)
 - [Kiến trúc hệ thống](./architecture/)
 - [Database](./database)
 - [API Documentation](./api)
-- [Tài liệu đính kèm](./documents/)
 
-## Quy ước lưu tài liệu
+## Cấu trúc tài liệu hiện tại
 
-- Nội dung cần đọc trực tiếp trên web: viết bằng Markdown trong thư mục `docs/`.
-- File Word, Excel, PowerPoint, PDF: đặt trong `docs/public/files/`.
-- Hình ảnh: đặt trong `docs/public/images/`.
-- Khi có trang mới, thêm trang đó vào sidebar trong `docs/.vitepress/config.ts`.
+| Nhóm | Nội dung |
+| --- | --- |
+| Tổng quan | Bối cảnh, mục tiêu, phạm vi, đối tượng sử dụng |
+| Nghiệp vụ | Chức năng chính, role, luồng xử lý, quy tắc kiểm soát |
+| Kỹ thuật | RAP/OData, ABAP object, security, transport, testing, timeline |
+| Thiết kế | Kiến trúc, database, API, UI/UX |
+| Quản lý | Thành viên, kế hoạch, biên bản họp, tài liệu đính kèm |

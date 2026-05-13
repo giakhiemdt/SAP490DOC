@@ -10,22 +10,25 @@ export default defineConfig({
     siteTitle: 'SAP490DOC',
     nav: [
       { text: 'Trang chủ', link: '/' },
-      { text: 'Yêu cầu', link: '/requirements/' },
-      { text: 'Thiết kế', link: '/architecture/' },
+      { text: 'Tổng quan', link: '/project/overview' },
+      { text: 'Nghiệp vụ', link: '/business/' },
+      { text: 'Kỹ thuật', link: '/technical/implementation-plan' },
       { text: 'Tài liệu', link: '/documents/' }
     ],
     sidebar: [
       {
         text: 'Tổng quan',
         items: [
-          { text: 'Giới thiệu', link: '/' },
+          { text: 'Trang chủ', link: '/' },
+          { text: 'Giới thiệu dự án', link: '/project/overview' },
           { text: 'Thành viên nhóm', link: '/team/' },
           { text: 'Kế hoạch', link: '/project-plan/' }
         ]
       },
       {
-        text: 'Phân tích yêu cầu',
+        text: 'Nghiệp vụ và yêu cầu',
         items: [
+          { text: 'Nghiệp vụ dự án', link: '/business/' },
           { text: 'Yêu cầu hệ thống', link: '/requirements/' },
           { text: 'Use Case', link: '/use-cases/' },
           { text: 'User Flow', link: '/user-flow/' }
@@ -34,6 +37,7 @@ export default defineConfig({
       {
         text: 'Thiết kế hệ thống',
         items: [
+          { text: 'Kế hoạch triển khai', link: '/technical/implementation-plan' },
           { text: 'Kiến trúc', link: '/architecture/' },
           { text: 'Database', link: '/database/' },
           { text: 'API', link: '/api/' },
