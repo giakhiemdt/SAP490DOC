@@ -28,6 +28,7 @@
     max-width: none;
     margin: 0;
     padding: 0 32px 0 var(--sap-sidebar-width);
+    background-color: var(--vp-nav-bg-color);
   }
 
   .VPNavBar .content,
